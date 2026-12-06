@@ -13,8 +13,8 @@ Chronomancer.EnableModule = 1
 
 #
 #    Chronomancer.EnableGoldCost
-#        Description: Charge gold for Noriol's services (instance reset, bot boost, Outland skip).
-#                     When disabled, all services are free.
+#        Description: Charge gold for all of Noriol's services. When disabled, all services are free.
+#                     Any individual cost below can also be set to 0 to make that service free.
 #        Default:     1 - (Enabled)
 #                     0 - (Disabled)
 
@@ -43,6 +43,39 @@ Chronomancer.BotBoostCostAmount = 1000
 #        Default:     5000
 
 Chronomancer.SkipOutlandCostAmount = 5000
+
+#
+#    Chronomancer.SyncCompanionCostPerLevel
+#        Description: Gold cost, per level gained and per bot, of bringing your own bots up to your level.
+#                     Offered below the max player level (at max level, the bot boost is used instead).
+#        Default:     5
+
+Chronomancer.SyncCompanionCostPerLevel = 5
+
+#
+#    Chronomancer.ReliveDayCostAmount
+#        Description: Gold cost of "Relive the day": resets your daily and weekly quests and clears your
+#                     profession cooldowns (transmutes, Mooncloth, Spellweave, ...).
+#        Default:     50
+
+Chronomancer.ReliveDayCostAmount = 50
+
+#
+#    Chronomancer.BorrowedTimeCostPerLevel
+#        Description: Gold cost, multiplied by your level, of "Borrowed time": sets your rested experience to
+#                     what remains of the current level, capped by the server's Rate.Rest.MaxBonus.
+#                     Not offered at max level or with experience gain disabled.
+#        Default:     2
+
+Chronomancer.BorrowedTimeCostPerLevel = 2
+
+#
+#    Chronomancer.ClearEffectsCostAmount
+#        Description: Gold cost of removing Resurrection Sickness, Deserter, Dungeon Deserter and the random
+#                     dungeon cooldown from you and your own bots.
+#        Default:     20
+
+Chronomancer.ClearEffectsCostAmount = 20
 
 #
 #    Chronomancer.SkipOutlandFromLevel

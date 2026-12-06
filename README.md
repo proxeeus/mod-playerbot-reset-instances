@@ -10,11 +10,21 @@ Adds **Chronomancer Noriol**, a mysterious NPC who manipulates timelines on your
   gold cost per bot. Gear, talents and spells are not handled; use the Playerbots commands for that.
 - **Outland Skip** — At level 58 (configurable), Noriol can boost your main character directly to level 68 to skip
   Outland entirely. Weapon and other level-based skills are raised to their new cap.
+- **Sync Companions** — Below the max level, bring your own Playerbots up to your level, paid per level gained.
+- **Relive the Day** — Reset your daily and weekly quests and clear your profession cooldowns.
+- **Borrowed Time** — Buy what remains of your current level as rested experience (capped by the server's
+  `Rate.Rest.MaxBonus`).
+- **Clear Lingering Effects** — Remove Resurrection Sickness, Deserter, Dungeon Deserter and the random dungeon
+  cooldown from you and your own Playerbots.
 - **Lore-Friendly Dialogues** — Immersive NPC text and branching gossip options.
 - **Configurable Costs** for each service:
   - Instance reset: default **10 gold**
   - Bot boost: default **1000 gold** per bot
   - Outland skip: default **5000 gold**
+  - Sync companions: default **5 gold** per level gained, per bot
+  - Relive the day: default **50 gold**
+  - Borrowed time: default **2 gold** × your level
+  - Clear lingering effects: default **20 gold** (you and all your bots)
 - **Spell FX and Emotes** — Time-altering animations to enhance immersion.
 
 ## Requirements
@@ -37,6 +47,8 @@ Adds **Chronomancer Noriol**, a mysterious NPC who manipulates timelines on your
 ## Notes
 
 - Instance Reset and Playerbot Boost are available at the max player level (80 by default).
+- Sync Companions and Borrowed Time are available below the max player level.
+- Clear Lingering Effects is only offered when you or one of your bots has one of those effects.
 - The Outland skip is available at `Chronomancer.SkipOutlandFromLevel` (58 by default).
 - `Chronomancer.EnableGoldCost = 0` makes every service free.
 
