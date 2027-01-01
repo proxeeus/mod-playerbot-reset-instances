@@ -153,7 +153,7 @@ namespace
         uint32 cleared = 0;
         player->GetSpellHistory()->ResetCooldowns([&cleared](SpellHistory::CooldownStorageType::iterator itr)
         {
-            if (!IsProfessionSpell(itr->first))
+            if (!IsProfessionSpell(itr->first.SpellId))
                 return false;
 
             ++cleared;
